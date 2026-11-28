@@ -3267,6 +3267,7 @@ def test_u16_a_functools_cache_over_a_wrapper_is_cleared_before_each_test(repo, 
     }
 
 
+@needs_monitoring
 def test_a_fixture_set_up_under_a_test_s_frozen_clock_is_still_credited(repo):
     """A test whose fixture freezes the clock (freezegun replaces ``time``'s
     functions) and then sets up a module fixture: the instance's start reads
